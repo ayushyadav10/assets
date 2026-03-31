@@ -1,0 +1,10 @@
+Name,Exchange,Quant Code,TT Code,Expiry
+Rapeseed Meal,ZCE,ZRSM,RM.es,"F,H,K,N,Q,U,X"
+Rapeseed Oil,ZCE,ZOI,OI.es,"F,H,K,N,U,X"
+ICE Canola,ICE_Europe,CRS,RS,"F,H,K,N,X"
+Malaysian Palm Oil,CME,FCPO,FCPO,"F,G,H,J,K,M,N,Q,U,V,X,Z"
+SoyOil,CBoT,BO,ZL,"F,H,K,N,Q,U,V,Z"
+SoyCrush,CBoT,SOM,,"F,H,K,N,Q,U"
+SoyMeal,CBoT,SM,ZM,"F,H,K,N,Q,U,V,Z"
+SoyBean,CBoT,SB,ZS,"F,H,K,N,Q,U,X"
+Rapeseed,Euronext,RS,YECO,"G,K,Q,X"

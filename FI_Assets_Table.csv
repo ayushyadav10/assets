@@ -1,0 +1,81 @@
+Name,Exchange,Quant Code,TT Code,Expiry
+ESTR,ICE_Europe,FER,ER3,"H,M,U,Z"
+SONIA 3M,ICE_Europe,SON,SO3,"H,M,U,Z"
+SONIA 1M,ICE_Europe,S1N,SOA,"F,G,H,J,K,M,N,Q,U,V,X,Z"
+SARON,ICE_Europe,FSR,SA3,"H,M,U,Z"
+SOFR 3M,CME,SRA,SR3,"H,M,U,Z"
+SOFR 1M,CME,S1R,SR1,"F,G,H,J,K,M,N,Q,U,V,X,Z"
+Euribor,ICE_Europe,ER,I,"H,M,U,Z"
+Fed Funds,Cbot,FF,ZQ,"F,G,H,J,K,M,N,Q,U,V,X,Z"
+Australia 90 Day Bank Bill,ASX,YBA,IR,"H,M,U,Z"
+Australia 30 Day Interbank Rate,ASX,YIB,IB,"F,G,H,J,K,M,N,Q,U,V,X,Z"
+3 month TONA Futures,ICE_Europe,JTOA,TOA3M,"H,M,U,Z"
+Euro-Schatz,Eurex,FGBS,FGBS,"H,M,U,Z"
+Euro-Bobl,Eurex,FGBM,FGBM,"H,M,U,Z"
+Euro-Bund,Eurex,FGBL,FGBL,"H,M,U,Z"
+Euro-Buxl,Eurex,FGBX,FGBX,"H,M,U,Z"
+Long-Term Euro-OAT,Eurex,FOAT,FOAT,"H,M,U,Z"
+Short-Term Euro-BTP,Eurex,FBTS,FBTS,"H,M,U,Z"
+Mid-Term Euro-BTP,Eurex,FBTM,FBTM,
+Long-Term Euro-BTP,Eurex,FBTP,FBTP,"H,M,U,Z"
+Canada-10yr Bond,MX,CGB,CGB,"H,M,U,Z"
+Canada-5yr Bond,MX,CGF,CGF,"H,M,U,Z"
+Canada-2yr Bond,MX,CGZ,CGZ,"H,M,U,Z"
+Long Gilt,ICE_Europe,FLG,R,"H,M,U,Z"
+Australia-3yr Bond,ASX,YTT,YT,"H,M,U,Z"
+Australia-10yr Bond,ASX,YTC,XT,"H,M,U,Z"
+Australia-5yr Bond,ASX,YYT,VT,"H,M,U,Z"
+FED Meeting Premium,,FED,,
+ECB Meeting Premium,,ECB,,
+BOE Meeting Premium,,BOE,,
+SNB Meeting Premium,,SNB,,
+RBA Meeting Premium,,RBA,,
+BOC Meeting Premium,,BOC,,
+Brazil Central Bank (BCB) Meeting Premium,,COP,,
+US 2 Year Yield,,US2YR,,
+US 3 Year Yield,,US3YR,,
+US 5 Year Yield,,US5YR,,
+US 7 Year Yield,,US7YR,,
+US 10 Year Yield,,US10YR,,
+US 30 Year Yield,,US30YR,,
+Germany 2 Year Yield,,DE2YR,,
+Germany 3 Year Yield,,DE3YR,,
+Germany 5 Year Yield,,DE5YR,,
+Germany 10 Year Yield,,DE10YR,,
+Germany 30 Year Yield,,DE30YR,,
+UK 2 Year Yield,,GB2YR,,
+UK 5 Year Yield,,GB5YR,,
+UK 10 Year Yield,,GB10YR,,
+Canada 2 Year Yield,,CA2YR,,
+Canada 3 Year Yield,,CA3YR,,
+Canada 10 Year Yield,,CA10YR,,
+Australia 2 Year Yield,,AU2YR,,
+Australia 5 Year Yield,,AU5YR,,
+Australia 10 Year Yield,,AU10YR,,
+US 2 Year 5 Year Yield Spread,,US2-5YR,,
+US 2 Year 10 Year Yield Spread,,US2-10YR,,
+US 5 Year 10 Year Yield Spread,,US5-10YR,,
+US 10 Year 30 Year Yield Spread,,US10-130YR,,
+US 5 Year 30 Year Yield Spread,,US5-30YR,,
+Germany 2 Year 5 Year Yield Spread,,DE2-5YR,,
+Germany 5 Year 10 Year Yield Spread,,DE5-10YR,,
+Germany 10 Year 30 Year Yield Spread,,DE10-30YR,,
+Germany 5 Year 30 Year Yield Spread,,DE5-30YR,,
+Germany 2 Year 10 Year Yield Spread,,DE2-10YR,,
+UK 2 Year 5 Year Yield Spread,,GB2-5YR,,
+UK 5 Year 10 Year Yield Spread,,GB5-10YR,,
+UK 10 Year 30 Year Yield Spread,,GB10-30YR,,
+UK 5 Year 30 Year Yield Spread,,GB5-30YR,,
+UK 2 Year 10 Year Yield Spread,,GB2-10YR,,
+Canada 2 Year 5 Year Yield Spread,,CA2-5YR,,
+Canada 5 Year 10 Year Yield Spread,,CA5-10YR,,
+Canada 10 Year 30 Year Yield Spread,,CA10-30YR,,
+Canada 5 Year 30 Year Yield Spread,,CA5-30YR,,
+Canada 2 Year 10 Year Yield Spread,,CA2-10YR,,
+US 2YR Treasury Bond Futures,CBOT,TU,ZT,"H,M,U,Z"
+US 3YR Treasury Bond Futures,CBOT,YR,Z3N,"H,M,U,Z"
+US 5YR Treasury Bond Futures,CBOT,FV,ZF,"H,M,U,Z"
+US 10YR Treasury Bond Futures,CBOT,TY,ZN,"H,M,U,Z"
+US Ultra 10YR Treasury Bond Futures,CBOT,TN,TN,"H,M,U,Z"
+US 30YR Treasury Bond Futures,CBOT,ZB,ZB,"H,M,U,Z"
+US Ultra 30YR Treasury Bond Futures,CBOT,AUL,UB,"H,M,U,Z"

@@ -1,0 +1,12 @@
+Name,Exchange,Quant Code,TT Code,Expiry
+Cash Settled Cheese,CME,CSC,CSC,"F,G,H,J,K,M,N,Q,U,V,X,Z"
+Milk Class III,CME,DC,DC,"F,G,H,J,K,M,N,Q,U,V,X,Z"
+Orange Juice,ICE,OJ,OJ,"F,H,K,N,U,X"
+Chinese Rubber,INE,SINR,NR.es,"F,G,H,J,K,M,N,Q,U,V,X,Z"
+London Sugar No.5,ICE,LSG,W,"H,K,Q,V,Z"
+Sugar No. 11,ICE_US,SG,SB,"H,K,N,V"
+Liffe Coffee,ICE_Europe,LKC,RC,"F,H,K,N,U,X"
+Liffe Cocoa,ICE_Europe,LCC,C,"H,K,N,U,Z"
+ICE Coffee,ICE_US,KC,KC,"H,K,N,U,Z"
+ICE Cocoa,ICE_US,CC,CC,"H,K,N,U,Z"
+Cotton,ICE_US,CT,CT,"H,K,N,V,Z"

@@ -1,0 +1,4 @@
+Name,Exchange,Quant Code,TT Code,Expiry
+Live Cattle,CME,LC,LE,"G,J,M,Q,V,Z"
+Lean Hogs,CME,LH,HE,"G,J,K,M,N,Q,V,Z"
+Feeder Cattle,CME,FC,GF,"F,H,J,K,Q,U,V,X"

@@ -1,0 +1,10 @@
+Name,Exchange,Quant Code,TT Code,Expiry
+Rough Rice,CBOT,ZR,ZR,"F,H,K,N,U,X"
+Oats,CBOT,OTS,ZO,"H,K,N,U,Z"
+Peanut,ZCE,ZPK,PK.es,"F,H,V,X,Z"
+Euronext Corn,Euronext,ECN,yEMA,"H,M,Q,X"
+MGE Hard Red Spring Wheat,CME,MW,MWE,"H,K,N,U,Z"
+Milling Wheat,Euronext,BL,yEBM,"H,K,U,Z"
+KCBT Wheat,Cbot,KW,KE,"H,K,N,U,Z"
+Corn,Cbot,CN,ZC,"H,K,N,U,Z"
+Wheat,Cbot,W,ZW,"H,K,N,U,Z"
